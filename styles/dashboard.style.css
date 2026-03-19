@@ -1,0 +1,89 @@
+/** Main Styling **/
+* {
+  padding: 0;
+  margin: 0;
+  font-size: 0.89873rem;
+}
+
+body {
+  font-family: 'zawgyi';
+  background-color: #ffffee;
+  color: ;
+}
+
+
+/** Home styling **/
+header {
+  padding: 8vh 10%;
+  background: burlywood;
+}
+
+header > h1 {
+  font-size: 3.2rem;
+  font-family: 'gravitas';
+  color: #131d23;
+}
+
+header > p {
+  color: #243fff;
+  font-size: 1.209rem;
+}
+
+.content-section {
+  padding:;
+  border-radius: 10px;
+  margin: 20px;
+  background: grey;
+  
+}
+
+.img-bg {
+  height:;
+  width: 100%;
+  background:;
+  background-position: 60% 55%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+}
+.grow-graph {
+  background-position: 60% 60%;
+}
+.img-bg > h3 {
+  padding-top: 20vh;
+  width: 100%;
+  background: transparent;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+.img-bg > h2 {
+  background: transparent;
+  padding-top: 10px;
+  font-size: 1.9rem;
+  font-weight: 1000;
+  padding-left: 10px;
+  color: slateblue;
+}
+.img-bg > p {
+  font-size: 1rem;
+  color: lightblue;
+  padding: 10px;
+}
+
+.img-bg > h2 ,  .img-bg > p {
+  background: rgba(12,12,12,79%);
+}
+
+.get-started-button {
+  padding: 20px;
+  text-align: center;
+  background: grey;
+}
+.get-started-button > button {
+  padding: 20px;
+  width: 60%;
+  background: linear-gradient(135deg, orchid, slateblue);
+  border-radius: 5px;
+  border: none;
+  
+}

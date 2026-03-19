@@ -1,0 +1,32 @@
+/** Common Fonts **/
+@font-face {
+  font-family: 'zawgyi';
+  src: url('../resos/fonts/Zawgyi-One.ttf');
+}
+@font-face {
+  font-family: 'gravitas';
+  src: url('../resos/fonts/GravitasOne-Regular.ttf');
+}
+
+footer {
+  background: rgba(45,45,44,98%);
+  padding: 5vh 20px;
+}
+
+.example-webs > h2 {
+  font-size: 1.3rem;
+  color: grey;
+}
+
+.example-webs > p {
+  font-size: 0.9rem;
+  color: gray;
+  padding: 20px 0;
+  text-align: center;
+}
+.example-webs > a {
+  display: block;
+  font-size: 1.2rem;
+  color: slateblue;
+  padding: 10px;
+}
